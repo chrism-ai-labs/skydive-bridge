@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-28 Start agent setup with status only
+
+Prove the client can reach the Mac before granting any control. The first check needs no metered session and leaves desktop access and file transfers as separate decisions.
+
 ## 2026-12-28 Release under GPLv3
 
 Chrism AI publishes this project under GPL-3.0-only so recipients of distributed versions can obtain and modify the corresponding source.

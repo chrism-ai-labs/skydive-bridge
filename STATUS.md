@@ -6,6 +6,8 @@
 
 ## Done recently
 
+- Added a copyable setup prompt. Verified tool discovery, Mac readiness and registration in an isolated Codex configuration.
+
 - Published the GNU GPLv3 licence and Chrism AI artwork.
 
 - Initial standalone release. Status is enabled by default. Desktop actions and file transfers require explicit settings.

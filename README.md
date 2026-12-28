@@ -10,6 +10,26 @@ A [Chrism AI](https://github.com/SAI-sentinal-ai) project · [GNU GPLv3](LICENSE
 
 > Independent community project. The integration relies on the English macOS interface and Skydive’s local task format. An app update can break it.
 
+## Set up with an agent
+
+Paste this into Claude Code, Codex, Antigravity, OpenCode or another coding agent with terminal access. Use your Mac directly, or connect over SSH from Linux or another Mac.
+
+```text
+Set up https://github.com/SAI-sentinal-ai/skydive-bridge for this
+MCP client. Read the README and SECURITY.md. Use a fresh checkout.
+Leave Skydive itself untouched. Skip interactive setup.
+In the shell and client, set SKYDIVE_ALLOW_ACTIONS=0 and
+SKYDIVE_ALLOW_COPY=0. Unset SKYDIVE_HOST for a local Mac. For a
+remote Mac, ask for an existing SSH alias and use it as SKYDIVE_HOST.
+Run the quick start commands up to and including skydive_status.
+If status works, add the stdio server using absolute paths and this
+client’s native settings. Preserve existing entries and approvals.
+Check that the bridge offers only skydive_status. Tell me what passed,
+what needs permission or a restart and how to undo the change.
+```
+
+A successful setup exposes just **`skydive_status`**. The check does not launch Skydive or use a Skydive session. [Enable desktop tasks](#run-one-supervised-task) separately when you can watch the Mac.
+
 ## Try a real task
 
 > Find the newest completed file in Downloads. Select it in Finder and tell me its name. Leave the file where it is.
