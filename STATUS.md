@@ -6,6 +6,8 @@
 
 ## Done recently
 
+- [Chrism AI](https://github.com/chrism-ai-labs/skydive-bridge) now hosts the project and setup prompts.
+
 - Added a copyable setup prompt. Verified tool discovery, Mac readiness and registration in an isolated Codex configuration.
 
 - Published the GNU GPLv3 licence and Chrism AI artwork.

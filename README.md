@@ -2,7 +2,7 @@
 
 # Skydive Bridge
 
-A [Chrism AI](https://github.com/SAI-sentinal-ai) project · [GNU GPLv3](LICENSE)
+A [Chrism AI](https://github.com/chrism-ai-labs) project · [GNU GPLv3](LICENSE)
 
 **Send a text task to ChatGPT Skydive on your Mac from an MCP client.** Run the bridge on the Mac itself or reach it over an existing SSH connection. The bridge checks which window has focus, submits once, waits for a matching reply and asks Skydive to quit.
 
@@ -15,7 +15,7 @@ A [Chrism AI](https://github.com/SAI-sentinal-ai) project · [GNU GPLv3](LICENSE
 Paste this into Claude Code, Codex, Antigravity, OpenCode or another coding agent with terminal access. Use your Mac directly, or connect over SSH from Linux or another Mac.
 
 ```text
-Set up https://github.com/SAI-sentinal-ai/skydive-bridge for this
+Set up https://github.com/chrism-ai-labs/skydive-bridge for this
 MCP client. Read the README and SECURITY.md. Use a fresh checkout.
 Leave Skydive itself untouched. Skip interactive setup.
 In the shell and client, set SKYDIVE_ALLOW_ACTIONS=0 and
@@ -47,7 +47,7 @@ Need the file on the computer running the MCP server? Enable transfers separatel
 You need [uv](https://docs.astral.sh/uv/getting-started/installation/), Python 3.11 or newer and an awake, unlocked Mac with the Swift command line tools. Set up [Skydive in ChatGPT](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows), select typing mode and quit Skydive. Use an account and Mac you control.
 
 ```sh
-git clone https://github.com/SAI-sentinal-ai/skydive-bridge.git
+git clone https://github.com/chrism-ai-labs/skydive-bridge.git
 cd skydive-bridge
 uv sync --locked
 uv run --locked python client.py

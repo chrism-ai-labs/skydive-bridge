@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-28 Move to Chrism AI
+
+Transfer the project intact to Chrism AI. Use the organisation address for new installs and keep the original repository path free for GitHub redirects.
+
 ## 2026-12-28 Start agent setup with status only
 
 Prove the client can reach the Mac before granting any control. The first check needs no metered session and leaves desktop access and file transfers as separate decisions.
