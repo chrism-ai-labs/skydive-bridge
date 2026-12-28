@@ -1,0 +1,21 @@
+# Status
+**Updated:** 2026-12-28
+**State:** active
+**Summary:** Experimental macOS desktop bridge for local and remote MCP clients.
+**Next:** Recheck launcher focus and task receipts when Skydive changes.
+
+## Done recently
+
+- Initial standalone release. Status is enabled by default. Desktop actions and file transfers require explicit settings.
+
+## In progress and open questions
+
+Compatibility outside the tested English UI and task schema is unverified.
+
+## Plan
+
+Keep the readiness check independent of metered sessions. Exercise failure paths with synthetic records.
+
+## Where it runs
+
+The Python controller runs on macOS or Linux. Swift runs on the Mac. The repository owner maintains this personal project.
