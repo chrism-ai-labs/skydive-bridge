@@ -6,6 +6,8 @@
 
 ## Done recently
 
+- Published the GNU GPLv3 licence and Chrism AI artwork.
+
 - Initial standalone release. Status is enabled by default. Desktop actions and file transfers require explicit settings.
 
 ## In progress and open questions
@@ -18,4 +20,4 @@ Keep the readiness check independent of metered sessions. Exercise failure paths
 
 ## Where it runs
 
-The Python controller runs on macOS or Linux. Swift runs on the Mac. The repository owner maintains this personal project.
+The Python controller runs on macOS or Linux. Swift runs on the Mac. Chrism AI maintains this project.

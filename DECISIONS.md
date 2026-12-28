@@ -1,5 +1,9 @@
 # Decisions
 
+## 2026-12-28 Release under GPLv3
+
+Chrism AI publishes this project under GPL-3.0-only so recipients of distributed versions can obtain and modify the corresponding source.
+
 ## 2026-12-28 Keep the bridge on standard input and output
 
 Use local execution or an existing verified SSH alias. This avoids a new network listener and keeps host selection outside model arguments.

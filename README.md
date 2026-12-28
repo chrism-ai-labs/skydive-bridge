@@ -2,6 +2,8 @@
 
 # Skydive Bridge
 
+A [Chrism AI](https://github.com/SAI-sentinal-ai) project · [GNU GPLv3](LICENSE)
+
 **Send a text task to ChatGPT Skydive on your Mac from an MCP client.** Run the bridge on the Mac itself or reach it over an existing SSH connection. The bridge checks which window has focus, submits once, waits for a matching reply and asks Skydive to quit.
 
 [Quick start](#quick-start) · [Connect a client](#connect-a-client) · [All nine tools](#tools) · [Safety](SECURITY.md) · [Troubleshooting](docs/guide.md)
@@ -91,3 +93,7 @@ Only `ask_skydive` and `latest_download` launch Skydive. The Mac budgets 38 and 
 Developed against macOS 27.2, Skydive 26.1222.1002638, English controls and task schema 4. A single local task profile is required for replies. See [how to test and contribute](CONTRIBUTING.md).
 
 Thanks to [gulbaki/skydive-mcp](https://github.com/gulbaki/skydive-mcp) for the targeted Return approach, [Skydive Prompt Pad](https://github.com/hyderomar92-ai/skydive-prompt-pad) for investigating launcher focus, and [skydive-mac-cli](https://github.com/PallavAg/skydive-mac-cli/blob/main/docs/title-replies.md) for the task title technique. This project is independent of OpenAI.
+
+## Licence
+
+Copyright © 2026 Chrism AI. Skydive Bridge is free software under the [GNU General Public License, version 3 only](LICENSE). It comes without warranty. Third-party dependencies retain their own licences.

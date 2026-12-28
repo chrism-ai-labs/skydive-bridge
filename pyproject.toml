@@ -1,6 +1,8 @@
 [project]
 name = "skydive-bridge"
 version = "0.1.0"
+license = "GPL-3.0-only"
+authors = [{name = "Chrism AI"}]
 description = "An independent stdio MCP server for ChatGPT Skydive on macOS"
 requires-python = ">=3.11"
 dependencies = ["mcp==1.30.0"]
