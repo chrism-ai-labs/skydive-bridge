@@ -6,6 +6,15 @@ A [Chrism AI](https://github.com/chrism-ai-labs) project · [GNU GPLv3](LICENSE)
 
 **Send a text task to ChatGPT Skydive on your Mac from an MCP client.** Run the bridge on the Mac itself or reach it over an existing SSH connection. The bridge checks which window has focus, submits once, waits for a matching reply and asks Skydive to quit.
 
+<details>
+<summary><strong>Watch the 24-second intro</strong> · Find the newest download on a Mac</summary>
+
+![Illustrated example. An agent asks Skydive to select the newest download. The bridge checks the Finder selection, date added and reply before returning Estimate.pdf. The file stays on the Mac.](docs/skydive-bridge.webp)
+
+[Download the intro in 1080p](https://github.com/chrism-ai-labs/skydive-bridge/raw/refs/heads/main/docs/skydive-bridge.mp4) · [Follow the example](#try-a-real-task)
+
+</details>
+
 [Quick start](#quick-start) · [Connect a client](#connect-a-client) · [All nine tools](#tools) · [Safety](SECURITY.md) · [Troubleshooting](docs/guide.md)
 
 > Independent community project. The integration relies on the English macOS interface and Skydive’s local task format. An app update can break it.

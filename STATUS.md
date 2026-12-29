@@ -1,10 +1,12 @@
 # Status
-**Updated:** 2026-12-28
+**Updated:** 2026-12-29
 **State:** active
 **Summary:** Experimental macOS desktop bridge for local and remote MCP clients.
 **Next:** Recheck launcher focus and task receipts when Skydive changes.
 
 ## Done recently
+
+- Added a 24-second illustrated introduction to the Downloads workflow, with a silent inline preview and a 1080p MP4. All filenames and times in the demo are fictional.
 
 - [Chrism AI](https://github.com/chrism-ai-labs/skydive-bridge) now hosts the project and setup prompts.
 
