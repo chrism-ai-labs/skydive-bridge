@@ -4,14 +4,18 @@
 
 A [Chrism AI](https://github.com/chrism-ai-labs) project · [GNU GPLv3](LICENSE)
 
-**Send a text task to ChatGPT Skydive on your Mac from an MCP client.** Run the bridge on the Mac itself or reach it over an existing SSH connection. The bridge checks which window has focus, submits once, waits for a matching reply and asks Skydive to quit.
+**Give an AI agent access to Mac apps through their menus and buttons.** Skydive Bridge connects an MCP client to ChatGPT Skydive on an awake, unlocked Mac. No app-specific connector required.
+
+Five minutes before a talk, the venue asks for a PDF. The only copy of the slides is in Keynote on a Mac at home. One message to a connected agent can start the export, leave out presenter notes and save a copy to iCloud Drive.
 
 <details>
-<summary><strong>Watch the 24-second intro</strong> · Find the newest download on a Mac</summary>
+<summary><strong>Watch the 30-second demo</strong> · From a Keynote file at home to a PDF on a phone</summary>
 
-![Illustrated example. An agent asks Skydive to select the newest download. The bridge checks the Finder selection, date added and reply before returning Estimate.pdf. The file stays on the Mac.](docs/skydive-bridge.webp)
+![Illustrated walkthrough. Skydive uses Keynote’s File menu to export Forum.key as a PDF without presenter notes. The PDF appears in Files on the phone after iCloud sync.](docs/skydive-bridge.webp)
 
-[Download the intro in 1080p](https://github.com/chrism-ai-labs/skydive-bridge/raw/refs/heads/main/docs/skydive-bridge.mp4) · [Follow the example](#try-a-real-task)
+[Download the intro in 1080p](https://github.com/chrism-ai-labs/skydive-bridge/raw/refs/heads/main/docs/skydive-bridge.mp4) · [Try the example](#try-a-real-task)
+
+The animation illustrates the workflow with sample slides. It uses no Keynote-specific MCP server or API.
 
 </details>
 
@@ -41,7 +45,15 @@ A successful setup exposes just **`skydive_status`**. The check does not launch 
 
 ## Try a real task
 
-> Find the newest completed file in Downloads. Select it in Finder and tell me its name. Leave the file where it is.
+After [setup and a supervised test](#run-one-supervised-task), put a small, non-sensitive sample deck called `Forum.key` on the Mac desktop. Check that [iCloud Drive](https://support.apple.com/en-us/118443) is active on both devices. Ask the connected agent to use `ask_skydive` with this instruction.
+
+> Open Forum.key from the desktop in Keynote. Use File → Export To → PDF. Leave presenter notes and skipped slides out. Save Forum.pdf in iCloud Drive. Stop if a file would be replaced or a prompt needs approval. Leave the original unchanged. Report the result.
+
+The bridge checks the input window, submits once, waits for a matching reply and asks Skydive to quit. The reply describes what Skydive saw. **Check the PDF in Files before sharing it.** The bridge cannot verify the contents of a general export.
+
+The same pattern works for short tasks in desktop software without an API. Name the file, the menu action, the destination and when to stop. See [Keynote’s export options](https://support.apple.com/guide/keynote/export-to-powerpoint-or-another-file-format-tana0d19882a/mac).
+
+### How download verification works
 
 Use `latest_download`. The bridge checks three things before it reports success.
 

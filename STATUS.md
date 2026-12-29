@@ -6,7 +6,7 @@
 
 ## Done recently
 
-- Added a 24-second illustrated introduction to the Downloads workflow, with a silent inline preview and a 1080p MP4. All filenames and times in the demo are fictional.
+- Replaced the Downloads intro with a 30-second illustration of a remote Keynote export using the Mac interface. The README includes the matching prompt, an inline preview and a silent 1080p MP4. The export has not been tested on a live desktop.
 
 - [Chrism AI](https://github.com/chrism-ai-labs/skydive-bridge) now hosts the project and setup prompts.
 
