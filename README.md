@@ -8,18 +8,7 @@ A [Chrism AI](https://github.com/chrism-ai-labs) project · [GNU GPLv3](LICENSE)
 
 Five minutes before a talk, the venue asks for a PDF. The only copy of the slides is in Keynote on a Mac at home. One message to a connected agent can start the export, leave out presenter notes and save a copy to iCloud Drive.
 
-<details>
-<summary><strong>Watch the 30-second demo</strong> · From a Keynote file at home to a PDF on a phone</summary>
-
-![Illustrated walkthrough. Skydive uses Keynote’s File menu to export Forum.key as a PDF without presenter notes. The PDF appears in Files on the phone after iCloud sync.](docs/skydive-bridge.webp)
-
-[Download the intro in 1080p](https://github.com/chrism-ai-labs/skydive-bridge/raw/refs/heads/main/docs/skydive-bridge.mp4) · [Try the example](#try-a-real-task)
-
-The animation illustrates the workflow with sample slides. It uses no Keynote-specific MCP server or API.
-
-</details>
-
-[Quick start](#quick-start) · [Connect a client](#connect-a-client) · [All nine tools](#tools) · [Safety](SECURITY.md) · [Troubleshooting](docs/guide.md)
+[Try the example](#try-a-real-task) · [Quick start](#quick-start) · [Connect a client](#connect-a-client) · [All nine tools](#tools) · [Safety](SECURITY.md) · [Troubleshooting](docs/guide.md)
 
 > Independent community project. The integration relies on the English macOS interface and Skydive’s local task format. An app update can break it.
 
